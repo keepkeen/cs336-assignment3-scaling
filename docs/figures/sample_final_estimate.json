@@ -1,0 +1,97 @@
+{
+  "estimated_flops_per_second": null,
+  "predicted_loss": 3.2072401901164267,
+  "predicted_non_embedding_params": 557709601.8538722,
+  "predicted_train_tokens": 2868876552.746224,
+  "scaling_law": {
+    "dataset_fit": {
+      "coefficient": 128.70216968745495,
+      "exponent": 0.3871046779613975,
+      "log_intercept": 4.857500972948362,
+      "n_points": 4,
+      "r_squared_log": 0.9965407926962924,
+      "rmse_log": 0.01767460192753388
+    },
+    "loss_fit": {
+      "coefficient": 47919341.41317626,
+      "exponent": -0.41389722513487087,
+      "irreducible_loss": 2.540738200000259,
+      "n_points": 4,
+      "r_squared": 0.9999684615089921,
+      "rmse": 0.0025508786803047057,
+      "rmse_log_excess": 0.0020187857946853197
+    },
+    "optima": [
+      {
+        "compute_budget": 6.000000000000004e+17,
+        "dataset_tokens": 1000000000.0000006,
+        "final_loss": 4.64,
+        "parameters": 100000000
+      },
+      {
+        "compute_budget": 1.2000000000000028e+18,
+        "dataset_tokens": 1250000000.0000029,
+        "final_loss": 4.12,
+        "parameters": 160000000
+      },
+      {
+        "compute_budget": 2.3999999999999933e+18,
+        "dataset_tokens": 1666666666.666662,
+        "final_loss": 3.72,
+        "parameters": 240000000
+      },
+      {
+        "compute_budget": 4.799999999999961e+18,
+        "dataset_tokens": 2222222222.222204,
+        "final_loss": 3.43,
+        "parameters": 360000000
+      }
+    ],
+    "parameter_fit": {
+      "coefficient": 0.0012949794636050653,
+      "exponent": 0.6128953220386023,
+      "log_intercept": -6.649260442176406,
+      "n_points": 4,
+      "r_squared_log": 0.9986171828128172,
+      "rmse_log": 0.017674601927534856
+    }
+  },
+  "target_flops": 9.6e+18,
+  "target_seconds": null,
+  "training_config": {
+    "architecture_config": {
+      "attention_bias": false,
+      "dtype": "bfloat16",
+      "head_dim": 64,
+      "hidden_size": 1152,
+      "intermediate_size": 3072,
+      "num_attention_heads": 18,
+      "num_hidden_layers": 35,
+      "num_key_value_heads": 18,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": 1000000,
+      "tie_word_embeddings": false,
+      "vocab_size": 32000
+    },
+    "max_runtime_seconds": 172800.0,
+    "model_seed": 0,
+    "n_evals": 16,
+    "optimizer_config": {
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "eps": 1e-08,
+      "eps_root": 1e-08,
+      "grad_clip_norm": 1.0,
+      "lr_scheduler": {
+        "final_lr_frac": 0.1,
+        "init_value": 0.0,
+        "peak_value": 0.0001843296018241988,
+        "warmup_frac": 0.05
+      },
+      "weight_decay": 0.01
+    },
+    "total_train_tokens": 2868903936,
+    "train_batch_size": 128,
+    "val_batch_size": 32
+  }
+}

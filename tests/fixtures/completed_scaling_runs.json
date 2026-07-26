@@ -1,0 +1,110 @@
+[
+  {
+    "experiment_id": 1,
+    "non_embedding_params": 50000000,
+    "total_train_tokens": 2000000000,
+    "final_loss": 4.82,
+    "compute_flops": 6e17,
+    "used_runtime_seconds": 1800.0,
+    "max_runtime_seconds": 2400.0
+  },
+  {
+    "experiment_id": 2,
+    "non_embedding_params": 100000000,
+    "total_train_tokens": 1000000000,
+    "final_loss": 4.64,
+    "compute_flops": 6e17,
+    "used_runtime_seconds": 1900.0,
+    "max_runtime_seconds": 2400.0
+  },
+  {
+    "experiment_id": 3,
+    "non_embedding_params": 200000000,
+    "total_train_tokens": 500000000,
+    "final_loss": 4.77,
+    "compute_flops": 6e17,
+    "used_runtime_seconds": 2100.0,
+    "max_runtime_seconds": 2400.0
+  },
+  {
+    "experiment_id": 4,
+    "non_embedding_params": 80000000,
+    "total_train_tokens": 2500000000,
+    "final_loss": 4.35,
+    "compute_flops": 1.2e18,
+    "used_runtime_seconds": 3400.0,
+    "max_runtime_seconds": 4200.0
+  },
+  {
+    "experiment_id": 5,
+    "non_embedding_params": 160000000,
+    "total_train_tokens": 1250000000,
+    "final_loss": 4.12,
+    "compute_flops": 1.2e18,
+    "used_runtime_seconds": 3600.0,
+    "max_runtime_seconds": 4200.0
+  },
+  {
+    "experiment_id": 6,
+    "non_embedding_params": 320000000,
+    "total_train_tokens": 625000000,
+    "final_loss": 4.26,
+    "compute_flops": 1.2e18,
+    "used_runtime_seconds": 3900.0,
+    "max_runtime_seconds": 4200.0
+  },
+  {
+    "experiment_id": 7,
+    "non_embedding_params": 120000000,
+    "total_train_tokens": 3333333333,
+    "final_loss": 3.94,
+    "compute_flops": 2.4e18,
+    "used_runtime_seconds": 6800.0,
+    "max_runtime_seconds": 7800.0
+  },
+  {
+    "experiment_id": 8,
+    "non_embedding_params": 240000000,
+    "total_train_tokens": 1666666667,
+    "final_loss": 3.72,
+    "compute_flops": 2.4e18,
+    "used_runtime_seconds": 7200.0,
+    "max_runtime_seconds": 7800.0
+  },
+  {
+    "experiment_id": 9,
+    "non_embedding_params": 480000000,
+    "total_train_tokens": 833333333,
+    "final_loss": 3.86,
+    "compute_flops": 2.4e18,
+    "used_runtime_seconds": 7600.0,
+    "max_runtime_seconds": 7800.0
+  },
+  {
+    "experiment_id": 10,
+    "non_embedding_params": 180000000,
+    "total_train_tokens": 4444444444,
+    "final_loss": 3.63,
+    "compute_flops": 4.8e18,
+    "used_runtime_seconds": 13700.0,
+    "max_runtime_seconds": 15000.0
+  },
+  {
+    "experiment_id": 11,
+    "non_embedding_params": 360000000,
+    "total_train_tokens": 2222222222,
+    "final_loss": 3.43,
+    "compute_flops": 4.8e18,
+    "used_runtime_seconds": 14400.0,
+    "max_runtime_seconds": 15000.0
+  },
+  {
+    "experiment_id": 12,
+    "non_embedding_params": 720000000,
+    "total_train_tokens": 1111111111,
+    "final_loss": 3.55,
+    "compute_flops": 4.8e18,
+    "used_runtime_seconds": 15100.0,
+    "max_runtime_seconds": 15600.0
+  }
+]

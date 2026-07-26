@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="620" viewBox="0 0 920 620">
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #17202a; }
+.grid { stroke: #d8dee9; stroke-width: 1; }
+.axis { stroke: #2f3b52; stroke-width: 1.4; }
+.fit { fill: none; stroke: #0b6e4f; stroke-width: 3; }
+.point { fill: #c44536; stroke: white; stroke-width: 1.4; }
+.tick { font-size: 12px; fill: #4b5563; }
+.label { font-size: 15px; font-weight: 600; }
+.title { font-size: 22px; font-weight: 700; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff" />
+<text class="title" x="460" y="32" text-anchor="middle">IsoFLOPs Scaling Law: Model Size</text>
+<line class="grid" x1="88.00" y1="58" x2="88.00" y2="542" />
+<text class="tick" x="88.00" y="564" text-anchor="middle">1e18</text>
+<line class="grid" x1="221.33" y1="58" x2="221.33" y2="542" />
+<text class="tick" x="221.33" y="564" text-anchor="middle">1e19</text>
+<line class="grid" x1="354.67" y1="58" x2="354.67" y2="542" />
+<text class="tick" x="354.67" y="564" text-anchor="middle">1e20</text>
+<line class="grid" x1="488.00" y1="58" x2="488.00" y2="542" />
+<text class="tick" x="488.00" y="564" text-anchor="middle">1e21</text>
+<line class="grid" x1="621.33" y1="58" x2="621.33" y2="542" />
+<text class="tick" x="621.33" y="564" text-anchor="middle">1e22</text>
+<line class="grid" x1="754.67" y1="58" x2="754.67" y2="542" />
+<text class="tick" x="754.67" y="564" text-anchor="middle">1e23</text>
+<line class="grid" x1="888.00" y1="58" x2="888.00" y2="542" />
+<text class="tick" x="888.00" y="564" text-anchor="middle">1e24</text>
+<line class="grid" x1="88" y1="542.00" x2="888" y2="542.00" />
+<text class="tick" x="78" y="546.00" text-anchor="end">1e8</text>
+<line class="grid" x1="88" y1="421.00" x2="888" y2="421.00" />
+<text class="tick" x="78" y="425.00" text-anchor="end">1e9</text>
+<line class="grid" x1="88" y1="300.00" x2="888" y2="300.00" />
+<text class="tick" x="78" y="304.00" text-anchor="end">1e10</text>
+<line class="grid" x1="88" y1="179.00" x2="888" y2="179.00" />
+<text class="tick" x="78" y="183.00" text-anchor="end">1e11</text>
+<line class="grid" x1="88" y1="58.00" x2="888" y2="58.00" />
+<text class="tick" x="78" y="62.00" text-anchor="end">1e12</text>
+<line class="axis" x1="88" y1="542" x2="888" y2="542" />
+<line class="axis" x1="88" y1="58" x2="88" y2="542" />
+<path class="fit" d="M 191.75 437.13 L 196.11 435.28 L 200.46 433.42 L 204.81 431.57 L 209.16 429.72 L 213.51 427.87 L 217.86 426.02 L 222.21 424.17 L 226.57 422.32 L 230.92 420.47 L 235.27 418.62 L 239.62 416.77 L 243.97 414.92 L 248.32 413.07 L 252.68 411.21 L 257.03 409.36 L 261.38 407.51 L 265.73 405.66 L 270.08 403.81 L 274.43 401.96 L 278.78 400.11 L 283.14 398.26 L 287.49 396.41 L 291.84 394.56 L 296.19 392.71 L 300.54 390.86 L 304.89 389.00 L 309.25 387.15 L 313.60 385.30 L 317.95 383.45 L 322.30 381.60 L 326.65 379.75 L 331.00 377.90 L 335.35 376.05 L 339.71 374.20 L 344.06 372.35 L 348.41 370.50 L 352.76 368.64 L 357.11 366.79 L 361.46 364.94 L 365.82 363.09 L 370.17 361.24 L 374.52 359.39 L 378.87 357.54 L 383.22 355.69 L 387.57 353.84 L 391.92 351.99 L 396.28 350.14 L 400.63 348.29 L 404.98 346.43 L 409.33 344.58 L 413.68 342.73 L 418.03 340.88 L 422.39 339.03 L 426.74 337.18 L 431.09 335.33 L 435.44 333.48 L 439.79 331.63 L 444.14 329.78 L 448.49 327.93 L 452.85 326.08 L 457.20 324.22 L 461.55 322.37 L 465.90 320.52 L 470.25 318.67 L 474.60 316.82 L 478.96 314.97 L 483.31 313.12 L 487.66 311.27 L 492.01 309.42 L 496.36 307.57 L 500.71 305.72 L 505.06 303.87 L 509.42 302.01 L 513.77 300.16 L 518.12 298.31 L 522.47 296.46 L 526.82 294.61 L 531.17 292.76 L 535.53 290.91 L 539.88 289.06 L 544.23 287.21 L 548.58 285.36 L 552.93 283.51 L 557.28 281.66 L 561.63 279.80 L 565.99 277.95 L 570.34 276.10 L 574.69 274.25 L 579.04 272.40 L 583.39 270.55 L 587.74 268.70 L 592.10 266.85 L 596.45 265.00 L 600.80 263.15 L 605.15 261.30 L 609.50 259.45 L 613.85 257.59 L 618.20 255.74 L 622.56 253.89 L 626.91 252.04 L 631.26 250.19 L 635.61 248.34 L 639.96 246.49 L 644.31 244.64 L 648.67 242.79 L 653.02 240.94 L 657.37 239.09 L 661.72 237.24 L 666.07 235.38 L 670.42 233.53 L 674.77 231.68 L 679.13 229.83 L 683.48 227.98 L 687.83 226.13 L 692.18 224.28 L 696.53 222.43 L 700.88 220.58 L 705.24 218.73 L 709.59 216.88 L 713.94 215.03 L 718.29 213.17 L 722.64 211.32 L 726.99 209.47 L 731.34 207.62 L 735.70 205.77 L 740.05 203.92 L 744.40 202.07 L 748.75 200.22 L 753.10 198.37 L 757.45 196.52 L 761.81 194.67 L 766.16 192.82 L 770.51 190.96 L 774.86 189.11 L 779.21 187.26 L 783.56 185.41 L 787.91 183.56 L 792.27 181.71 L 796.62 179.86 L 800.97 178.01 L 805.32 176.16 L 809.67 174.31 L 814.02 172.46 L 818.38 170.61 L 822.73 168.75 L 827.08 166.90 L 831.43 165.05 L 835.78 163.20 L 840.13 161.35 L 844.48 159.50 L 848.84 157.65 L 853.19 155.80 L 857.54 153.95 L 861.89 152.10 L 866.24 150.25 L 870.59 148.40 L 874.95 146.54 L 879.30 144.69 L 883.65 142.84 L 888.00 140.99" />
+<circle class="point" cx="191.75" cy="435.28" r="5.5"><title>C=6.000e+18, N=7.621e+08, loss=5.8999</title></circle>
+<circle class="point" cx="221.33" cy="432.29" r="5.5"><title>C=1.000e+19, N=8.066e+08, loss=5.6179</title></circle>
+<circle class="point" cx="284.95" cy="398.42" r="5.5"><title>C=3.000e+19, N=1.537e+09, loss=5.1072</title></circle>
+<circle class="point" cx="325.09" cy="385.85" r="5.5"><title>C=6.000e+19, N=1.952e+09, loss=4.8306</title></circle>
+<circle class="point" cx="354.67" cy="359.01" r="5.5"><title>C=1.000e+20, N=3.253e+09, loss=4.6529</title></circle>
+<circle class="point" cx="418.28" cy="327.69" r="5.5"><title>C=3.000e+20, N=5.904e+09, loss=4.3112</title></circle>
+<circle class="point" cx="458.42" cy="318.96" r="5.5"><title>C=6.000e+20, N=6.971e+09, loss=4.1212</title></circle>
+<circle class="point" cx="488.00" cy="319.81" r="5.5"><title>C=1.000e+21, N=6.859e+09, loss=4.0028</title></circle>
+<circle class="point" cx="551.62" cy="289.77" r="5.5"><title>C=3.000e+21, N=1.215e+10, loss=3.7732</title></circle>
+<text class="label" x="488" y="596" text-anchor="middle">Training compute budget C (FLOPs)</text>
+<text class="label" transform="translate(24 300) rotate(-90)" text-anchor="middle">Optimal model size N (parameters)</text>
+<text class="tick" x="760" y="76">red: selected optima</text>
+<text class="tick" x="760" y="96">green: fitted power law</text>
+</svg>

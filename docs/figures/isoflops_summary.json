@@ -1,0 +1,97 @@
+{
+  "dataset_fit": {
+    "coefficient": 0.14325695627086069,
+    "exponent": 0.5313173322562995,
+    "log_intercept": -1.9431153642112555,
+    "n_points": 9,
+    "r_squared_log": 0.9833505185574002,
+    "rmse_log": 0.1380199924233246
+  },
+  "loss_fit": {
+    "coefficient": 6522.905027601051,
+    "exponent": -0.17631396459901794,
+    "irreducible_loss": 2.7080808233477907,
+    "n_points": 9,
+    "r_squared": 0.9999849574480402,
+    "rmse": 0.0026804270556233007,
+    "rmse_log_excess": 0.00133956820080582
+  },
+  "optima": [
+    {
+      "compute_budget": 6e+18,
+      "dataset_tokens": 1312175089.1277542,
+      "final_loss": 5.899930270214304,
+      "parameters": 762093419
+    },
+    {
+      "compute_budget": 1e+19,
+      "dataset_tokens": 2066164157.4439783,
+      "final_loss": 5.617943423092358,
+      "parameters": 806647749
+    },
+    {
+      "compute_budget": 3e+19,
+      "dataset_tokens": 3253402961.5703735,
+      "final_loss": 5.107176953205009,
+      "parameters": 1536852354
+    },
+    {
+      "compute_budget": 6e+19,
+      "dataset_tokens": 5122841182.472726,
+      "final_loss": 4.830586005050577,
+      "parameters": 1952041776
+    },
+    {
+      "compute_budget": 1e+20,
+      "dataset_tokens": 5122841182.472726,
+      "final_loss": 4.6528929644335255,
+      "parameters": 3253402960
+    },
+    {
+      "compute_budget": 3e+20,
+      "dataset_tokens": 8469069901.558091,
+      "final_loss": 4.311218819265305,
+      "parameters": 5903836027
+    },
+    {
+      "compute_budget": 6e+20,
+      "dataset_tokens": 14345028996.903902,
+      "final_loss": 4.121240846441071,
+      "parameters": 6971055968
+    },
+    {
+      "compute_budget": 1e+21,
+      "dataset_tokens": 24297810658.27429,
+      "final_loss": 4.002834749948777,
+      "parameters": 6859328563
+    },
+    {
+      "compute_budget": 3e+21,
+      "dataset_tokens": 41155971378.46459,
+      "final_loss": 3.773187514504335,
+      "parameters": 12148905329
+    }
+  ],
+  "parameter_fit": {
+    "coefficient": 1.163410636419932,
+    "exponent": 0.46868266774370076,
+    "log_intercept": 0.1513558949831868,
+    "n_points": 9,
+    "r_squared_log": 0.9787041983969744,
+    "rmse_log": 0.13801999242332505
+  },
+  "predictions": [
+    {
+      "compute_budget": 1e+23,
+      "predicted_dataset_tokens": 237910911842.05316,
+      "predicted_loss": 3.28248801611801,
+      "predicted_parameters": 70054233904.71274
+    },
+    {
+      "compute_budget": 1e+24,
+      "predicted_dataset_tokens": 808596195789.285,
+      "predicted_loss": 3.0908226321176127,
+      "predicted_parameters": 206118539185.03867
+    }
+  ]
+}
